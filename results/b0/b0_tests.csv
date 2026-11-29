@@ -1,0 +1,9 @@
+test,quantity,value,threshold,result
+1. PCA on a known matrix,max rel. error of eigenvalues,~0 (< 10^-12),0.0000000000010,PASS
+2a. Zero volatility: bonds,"max |E[D(0,T)] - P(0,T)|",~0 (< 10^-12),0.0000000000010,PASS
+2b. Zero volatility: Black,|Black(s^2 -> 0) - intrinsic|,0,0.0000000000010,PASS
+3. Monte Carlo vs exact price,max |z| over the main table,0.86,3.0,PASS
+4. Bonds under Q,max |z| over T and h,1.6,3.0,PASS
+5. Discrete drift,max |lhs - rhs| / max |rhs|,~0 (< 10^-12),0.00000000010,PASS
+6. Reference accuracy,|s^2(GL8) - s^2(GL16)| / s^2,0,0.00000000010,PASS
+7. Grid check (M3),error raised for h = 1/10 (1 = yes),1.0,-,PASS

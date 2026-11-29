@@ -1,0 +1,3 @@
+Circuit,Logical qubits,Physical qubits (Fez),Written: gates,Written: depth,Ideal (Aer): depth,Ideal (Aer): 2q,Fez: gates,Fez: depth,Fez: 2q (cz)
+eigenvector (iteration 1),3,"[143, 136, 142]","{'h': 5, 'c-unitary': 2, 'csdg': 1}",6,11,6,"{'sx': 22, 'rz': 21, 'cz': 9, 'x': 2}",33,9
+eigenvalue,4,"[117, 124, 125, 126]","{'h': 6, 'c-unitary': 3, 'csdg': 2, 'circuit-110': 1, 'ctdg': 1}",9,19,11,"{'sx': 38, 'rz': 34, 'cz': 14, 'x': 2}",60,14

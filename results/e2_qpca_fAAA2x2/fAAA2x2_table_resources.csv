@@ -1,0 +1,3 @@
+Circuit,Qubits,Depth,Two-qubit gates,Total gates,U applications per shot,Runs,Shots per run,Oracle calls (total),Compilation time per run (s),Simulation time per run (s)
+eigenvector (iteration 1),3,11,6,17,3,6,8192,147456,0.032,0.001
+eigenvalue,4,19,11,28,7,1,8192,57344,0.031,0.001
