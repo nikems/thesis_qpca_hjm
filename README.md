@@ -14,8 +14,11 @@ ECB AAA forward rates. The qPCA part follows Martin et al. (2021), Phys. Rev. Re
 - `e5_qpca_hardware.ipynb`, `e5b_qpca_hardware_full.ipynb`: qPCA on the IBM processor `ibm_fez`
 - `e6_qpca_pricing.ipynb`: caplet price with the qPCA factors
 
+
 Tables and figures of each notebook are in `results/`. The input data are in `data/`.
 `QPCA Martin/` contains the original code of Martin et al. (Qiskit 0.7.1), only as reference.
+
+`ibm_screenshots/` contains one example of the job page that IBM shows after a run on the processor (job dc51tvqnj2vs73dkt39g)
 
 ## How to run
 
