@@ -1,6 +1,6 @@
 # qPCA for HJM caplet pricing
 
-Code of my thesis. Classical PCA and quantum PCA (qPCA) are used to build the
+Classical PCA and quantum PCA (qPCA) are used to build the
 volatility factors of an HJM model, and the factors are used to price a 3M x 3M caplet on
 ECB AAA forward rates. The qPCA part follows Martin et al. (2021), Phys. Rev. Research 3, 013167.
 
