@@ -1,0 +1,9 @@
+Matrix,Circuit,shot-noise TVD 95%,kept ideal,moduli ideal,F ideal,padding ideal,kept noisy,moduli noisy,F noisy,padding noisy,kept hardware,moduli hardware,F hardware,padding hardware,peak ideal,share ideal,peak noisy,share noisy,peak hardware,share hardware
+Martin 2x2,Eigenvector,0.016,4277.3285,[0.7972 0.6037],0.9958,,4166.4,[0.7967 0.6044],0.9957,,3938.0,[0.7987 0.6018],0.9961,,,,,,,
+Martin 2x2,Eigenvalue,0.0136,,,,,,,,,,,,,111,0.9391,111,0.8901,111,0.8529
+Martin 3x3,Eigenvector,0.017,5354.3705,[0.6497 0.5261 0.5488 0.    ],0.9994,0.0,5151.0,[0.6449 0.5292 0.5428 0.0969],0.9898,0.0094,4783.0,[0.6424 0.5447 0.5287 0.1053],0.9874,0.0111,,,,,,
+Martin 3x3,Eigenvalue,0.0218,,,,,,,,,,,,,110,0.5795,110,0.5374,110,0.5184
+ECB 2x2,Eigenvector,0.0153,1911.0322,[0.5643 0.8256],0.9992,,1881.2,[0.5639 0.8258],0.9992,,1881.0,[0.5778 0.8162],0.998,,,,,,,
+ECB 2x2,Eigenvalue,0.0158,,,,,,,,,,,,,111,0.8153,111,0.7723,111,0.7114
+ECB 3x3,Eigenvector,0.019,2957.5816,[0.3816 0.6362 0.6706 0.    ],0.9908,0.0,2872.8,[0.3972 0.6263 0.6591 0.1252],0.9717,0.0157,2630.0,[0.3611 0.6067 0.6919 0.151 ],0.9731,0.0228,,,,,,
+ECB 3x3,Eigenvalue,0.015,,,,,,,,,,,,,111,0.9545,111,0.8831,111,0.7847

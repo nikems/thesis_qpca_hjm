@@ -1,0 +1,3 @@
+Matrix,k,V_ref (bp),lambda_hat,angle (deg),V (bp),error (bp),eigenvalue part,eigenvector part,rel. error (%)
+ECB 2x2,2,3.8584,0.875,1.5594,3.9461,0.0876,0.0109,0.0833,2.2711
+ECB 3x3,1,3.0398,0.875,6.9861,3.228,0.1882,0.0263,0.1605,6.1913

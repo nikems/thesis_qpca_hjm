@@ -1,0 +1,9 @@
+Matrix,Circuit,Physical qubits,Depth,Two-qubit gates,Median T1 (us),Median T2 (us),Median readout error,Median cz error
+Martin 2x2,Eigenvector,"[22, 23, 24]",33,9,154.3,137.6,0.0033,0.0018
+Martin 2x2,Eigenvalue,"[16, 22, 23, 24]",60,16,151.4,120.3,0.0033,0.0018
+Martin 3x3,Eigenvector,"[21, 22, 23, 24]",90,22,150.4,128.2,0.0033,0.0018
+Martin 3x3,Eigenvalue,"[20, 21, 22, 23, 24]",132,38,154.3,137.6,0.0033,0.0018
+ECB 2x2,Eigenvector,"[22, 23, 24]",30,9,154.3,137.6,0.0033,0.0018
+ECB 2x2,Eigenvalue,"[16, 22, 23, 24]",63,16,151.4,120.3,0.0033,0.0018
+ECB 3x3,Eigenvector,"[21, 22, 23, 24]",90,22,150.4,128.2,0.0033,0.0018
+ECB 3x3,Eigenvalue,"[20, 21, 22, 23, 24]",132,37,154.3,137.6,0.0033,0.0018

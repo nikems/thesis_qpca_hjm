@@ -1,0 +1,12 @@
+,Value
+Python,3.11.16
+Qiskit,2.5.2
+Qiskit Aer,0.17.2
+NumPy,2.4.6
+SciPy,1.17.1
+Backend,fake_fez
+Calibration snapshot,2025-02-26 15:16:25-05:00
+Shots per run,8192
+Simulator seeds,"[14001, 14002, 14003, 14004, 14005]"
+Transpilation,"optimization_level=3, seed_transpiler=0"
+Date of execution,2026-11-28

@@ -1,0 +1,9 @@
+Matrix,Circuit,Qubits,Depth,Two-qubit gates,Shots per run,Runs,Oracle calls,Compilation time (s),Simulation time (s)
+Martin 2x2,Eigenvector (iteration 1),3,33,9,8192,6,147456,0.08,1.026
+Martin 2x2,Eigenvalue,4,62,16,8192,2,114688,0.081,0.995
+Martin 3x3,Eigenvector (iteration 1),4,92,22,8192,6,147456,0.082,1.248
+Martin 3x3,Eigenvalue,5,132,38,8192,2,114688,0.081,1.047
+ECB 2x2,Eigenvector (iteration 1),3,30,9,8192,6,147456,0.08,1.017
+ECB 2x2,Eigenvalue,4,63,16,8192,2,114688,0.081,1.237
+ECB 3x3,Eigenvector (iteration 1),4,90,22,8192,6,147456,0.08,1.005
+ECB 3x3,Eigenvalue,5,132,37,8192,2,114688,0.083,1.014

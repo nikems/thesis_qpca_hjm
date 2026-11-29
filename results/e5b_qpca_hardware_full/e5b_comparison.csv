@@ -1,0 +1,24 @@
+Matrix,Source,F moduli it1,F moduli it2,F moduli it3,F moduli it4,F,lambda_hat,share
+Martin 2x2,ideal simulator (mean),0.9962,0.9997,0.9999,0.9999,0.9999,0.875,0.9398
+Martin 2x2,noisy simulator (mean),0.9959,0.9995,0.9999,0.9999,0.9999,0.875,0.8815
+Martin 2x2,noisy simulator (min),0.9943,0.999,0.9998,0.9997,0.9997,0.875,0.8789
+Martin 2x2,noisy simulator (max),0.997,0.9998,1.0,1.0,1.0,0.875,0.8848
+Martin 2x2,ibm_fez,0.9961,0.9999,0.9985,1.0,0.9998,0.875,0.8375
+Martin 2x2,"Martin et al., chip",0.9661,0.9597,0.9666,0.9434,0.9732,0.875,0.2382
+Martin 2x2,"Martin et al., simulator",,,,,,0.875,0.9126
+Martin 3x3,ideal simulator (mean),0.9994,0.9999,0.9999,0.9999,0.9999,0.75,0.5782
+Martin 3x3,noisy simulator (mean),0.9897,0.9922,0.9912,0.9919,0.9919,0.75,0.5154
+Martin 3x3,noisy simulator (min),0.9882,0.9892,0.9904,0.9908,0.9908,0.75,0.512
+Martin 3x3,noisy simulator (max),0.9923,0.9941,0.9917,0.9933,0.9933,0.75,0.5186
+Martin 3x3,ibm_fez,0.9874,0.9931,0.9948,0.9928,0.9928,0.75,0.5325
+Martin 3x3,"Martin et al., simulator",,,,,0.8217,,
+ECB 2x2,ideal simulator (mean),0.999,0.9999,1.0,1.0,0.9998,0.875,0.8168
+ECB 2x2,noisy simulator (mean),0.9988,0.9998,0.9999,0.9999,0.9997,0.875,0.7668
+ECB 2x2,noisy simulator (min),0.9985,0.9994,0.9997,0.9998,0.9992,0.875,0.7637
+ECB 2x2,noisy simulator (max),0.9997,1.0,1.0,1.0,1.0,0.875,0.7722
+ECB 2x2,ibm_fez,0.998,0.9982,0.9986,0.9993,0.999,0.875,0.7102
+ECB 3x3,ideal simulator (mean),0.99,0.9986,0.9998,0.9998,0.9998,0.875,0.954
+ECB 3x3,noisy simulator (mean),0.9732,0.9846,0.984,0.9858,0.9858,0.875,0.8433
+ECB 3x3,noisy simulator (min),0.9713,0.9806,0.9828,0.9834,0.9834,0.875,0.8392
+ECB 3x3,noisy simulator (max),0.9759,0.9864,0.9854,0.9891,0.9891,0.875,0.8485
+ECB 3x3,ibm_fez,0.9731,0.9848,0.9842,0.9852,0.9852,0.875,0.7607

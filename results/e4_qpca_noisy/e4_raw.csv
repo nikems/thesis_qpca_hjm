@@ -1,0 +1,241 @@
+Matrix,Noise model,Seed,Input,F,eps,TVD
+Martin 2x2,Ideal,14001,estimated,0.9999,0.0174,0.0027
+Martin 2x2,Ideal,14001,exact,0.9999,0.0174,0.0024
+Martin 2x2,Ideal,14002,estimated,0.9998,0.0174,0.003
+Martin 2x2,Ideal,14002,exact,0.9998,0.0174,0.0033
+Martin 2x2,Ideal,14003,estimated,0.9999,0.0174,0.003
+Martin 2x2,Ideal,14003,exact,0.9999,0.0174,0.0016
+Martin 2x2,Ideal,14004,estimated,1.0,0.0174,0.0034
+Martin 2x2,Ideal,14004,exact,1.0,0.0174,0.0034
+Martin 2x2,Ideal,14005,estimated,1.0,0.0174,0.0025
+Martin 2x2,Ideal,14005,exact,1.0,0.0174,0.004
+Martin 2x2,Readout,14001,estimated,0.9999,0.0174,0.0204
+Martin 2x2,Readout,14001,exact,0.9999,0.0174,0.0185
+Martin 2x2,Readout,14002,estimated,0.9997,0.0174,0.0201
+Martin 2x2,Readout,14002,exact,0.9997,0.0174,0.0191
+Martin 2x2,Readout,14003,estimated,0.9998,0.0174,0.016
+Martin 2x2,Readout,14003,exact,0.9998,0.0174,0.0158
+Martin 2x2,Readout,14004,estimated,1.0,0.0174,0.0189
+Martin 2x2,Readout,14004,exact,1.0,0.0174,0.0233
+Martin 2x2,Readout,14005,estimated,0.9999,0.0174,0.019
+Martin 2x2,Readout,14005,exact,0.9999,0.0174,0.0211
+Martin 2x2,1q gates,14001,estimated,0.9999,0.0174,0.0085
+Martin 2x2,1q gates,14001,exact,0.9999,0.0174,0.0066
+Martin 2x2,1q gates,14002,estimated,0.9998,0.0174,0.0073
+Martin 2x2,1q gates,14002,exact,0.9998,0.0174,0.0065
+Martin 2x2,1q gates,14003,estimated,0.9999,0.0174,0.0076
+Martin 2x2,1q gates,14003,exact,0.9999,0.0174,0.006
+Martin 2x2,1q gates,14004,estimated,1.0,0.0174,0.0065
+Martin 2x2,1q gates,14004,exact,1.0,0.0174,0.0088
+Martin 2x2,1q gates,14005,estimated,1.0,0.0174,0.0069
+Martin 2x2,1q gates,14005,exact,1.0,0.0174,0.0089
+Martin 2x2,2q gates,14001,estimated,0.9999,0.0174,0.034
+Martin 2x2,2q gates,14001,exact,0.9999,0.0174,0.0325
+Martin 2x2,2q gates,14002,estimated,0.9998,0.0174,0.0294
+Martin 2x2,2q gates,14002,exact,0.9998,0.0174,0.0336
+Martin 2x2,2q gates,14003,estimated,0.9999,0.0174,0.0306
+Martin 2x2,2q gates,14003,exact,0.9999,0.0174,0.0327
+Martin 2x2,2q gates,14004,estimated,1.0,0.0174,0.0335
+Martin 2x2,2q gates,14004,exact,1.0,0.0174,0.0303
+Martin 2x2,2q gates,14005,estimated,1.0,0.0174,0.0339
+Martin 2x2,2q gates,14005,exact,1.0,0.0174,0.035
+Martin 2x2,Decoherence,14001,estimated,0.9999,0.0174,0.025
+Martin 2x2,Decoherence,14001,exact,0.9999,0.0174,0.0249
+Martin 2x2,Decoherence,14002,estimated,0.9998,0.0174,0.0238
+Martin 2x2,Decoherence,14002,exact,0.9998,0.0174,0.024
+Martin 2x2,Decoherence,14003,estimated,0.9999,0.0174,0.0208
+Martin 2x2,Decoherence,14003,exact,0.9999,0.0174,0.0238
+Martin 2x2,Decoherence,14004,estimated,1.0,0.0174,0.0226
+Martin 2x2,Decoherence,14004,exact,1.0,0.0174,0.0238
+Martin 2x2,Decoherence,14005,estimated,1.0,0.0174,0.0252
+Martin 2x2,Decoherence,14005,exact,1.0,0.0174,0.0255
+Martin 2x2,Full,14001,estimated,0.9999,0.0174,0.0587
+Martin 2x2,Full,14001,exact,0.9999,0.0174,0.0563
+Martin 2x2,Full,14002,estimated,0.9997,0.0174,0.0553
+Martin 2x2,Full,14002,exact,0.9997,0.0174,0.059
+Martin 2x2,Full,14003,estimated,0.9998,0.0174,0.0541
+Martin 2x2,Full,14003,exact,0.9998,0.0174,0.0564
+Martin 2x2,Full,14004,estimated,1.0,0.0174,0.0592
+Martin 2x2,Full,14004,exact,1.0,0.0174,0.0564
+Martin 2x2,Full,14005,estimated,0.9999,0.0174,0.0601
+Martin 2x2,Full,14005,exact,0.9999,0.0174,0.0587
+Martin 3x3,Ideal,14001,estimated,0.9999,-0.0499,0.0057
+Martin 3x3,Ideal,14001,exact,0.9999,-0.0499,0.0139
+Martin 3x3,Ideal,14002,estimated,0.9999,-0.0499,0.0069
+Martin 3x3,Ideal,14002,exact,0.9999,-0.0499,0.0059
+Martin 3x3,Ideal,14003,estimated,0.9999,-0.0499,0.0093
+Martin 3x3,Ideal,14003,exact,0.9999,-0.0499,0.0069
+Martin 3x3,Ideal,14004,estimated,0.9997,-0.0499,0.0094
+Martin 3x3,Ideal,14004,exact,0.9997,-0.0499,0.013
+Martin 3x3,Ideal,14005,estimated,1.0,-0.0499,0.0048
+Martin 3x3,Ideal,14005,exact,1.0,-0.0499,0.0118
+Martin 3x3,Readout,14001,estimated,0.9964,-0.0499,0.0108
+Martin 3x3,Readout,14001,exact,0.9964,-0.0499,0.0069
+Martin 3x3,Readout,14002,estimated,0.9967,-0.0499,0.014
+Martin 3x3,Readout,14002,exact,0.9967,-0.0499,0.0152
+Martin 3x3,Readout,14003,estimated,0.998,-0.0499,0.0182
+Martin 3x3,Readout,14003,exact,0.998,-0.0499,0.0112
+Martin 3x3,Readout,14004,estimated,0.9968,-0.0499,0.0185
+Martin 3x3,Readout,14004,exact,0.9968,-0.0499,0.0113
+Martin 3x3,Readout,14005,estimated,0.9977,-0.0499,0.016
+Martin 3x3,Readout,14005,exact,0.9977,-0.0499,0.0086
+Martin 3x3,1q gates,14001,estimated,0.9992,-0.0499,0.0139
+Martin 3x3,1q gates,14001,exact,0.9992,-0.0499,0.0132
+Martin 3x3,1q gates,14002,estimated,0.9989,-0.0499,0.016
+Martin 3x3,1q gates,14002,exact,0.9989,-0.0499,0.0174
+Martin 3x3,1q gates,14003,estimated,0.9994,-0.0499,0.0156
+Martin 3x3,1q gates,14003,exact,0.9994,-0.0499,0.0107
+Martin 3x3,1q gates,14004,estimated,0.9989,-0.0499,0.0124
+Martin 3x3,1q gates,14004,exact,0.9989,-0.0499,0.01
+Martin 3x3,1q gates,14005,estimated,0.9981,-0.0499,0.0141
+Martin 3x3,1q gates,14005,exact,0.9981,-0.0499,0.0113
+Martin 3x3,2q gates,14001,estimated,0.9953,-0.0499,0.0617
+Martin 3x3,2q gates,14001,exact,0.9953,-0.0499,0.0586
+Martin 3x3,2q gates,14002,estimated,0.9956,-0.0499,0.0582
+Martin 3x3,2q gates,14002,exact,0.9956,-0.0499,0.0679
+Martin 3x3,2q gates,14003,estimated,0.9966,-0.0499,0.0578
+Martin 3x3,2q gates,14003,exact,0.9966,-0.0499,0.0557
+Martin 3x3,2q gates,14004,estimated,0.9953,-0.0499,0.0557
+Martin 3x3,2q gates,14004,exact,0.9953,-0.0499,0.0545
+Martin 3x3,2q gates,14005,estimated,0.9948,-0.0499,0.0592
+Martin 3x3,2q gates,14005,exact,0.9948,-0.0499,0.0581
+Martin 3x3,Decoherence,14001,estimated,0.9981,-0.0499,0.0247
+Martin 3x3,Decoherence,14001,exact,0.9981,-0.0499,0.0199
+Martin 3x3,Decoherence,14002,estimated,0.9986,-0.0499,0.027
+Martin 3x3,Decoherence,14002,exact,0.9986,-0.0499,0.0291
+Martin 3x3,Decoherence,14003,estimated,0.9988,-0.0499,0.0258
+Martin 3x3,Decoherence,14003,exact,0.9988,-0.0499,0.0198
+Martin 3x3,Decoherence,14004,estimated,0.9986,-0.0499,0.0214
+Martin 3x3,Decoherence,14004,exact,0.9986,-0.0499,0.0171
+Martin 3x3,Decoherence,14005,estimated,0.9978,-0.0499,0.0258
+Martin 3x3,Decoherence,14005,exact,0.9978,-0.0499,0.0209
+Martin 3x3,Full,14001,estimated,0.9908,-0.0499,0.0729
+Martin 3x3,Full,14001,exact,0.9908,-0.0499,0.0722
+Martin 3x3,Full,14002,estimated,0.9917,-0.0499,0.0733
+Martin 3x3,Full,14002,exact,0.9917,-0.0499,0.0825
+Martin 3x3,Full,14003,estimated,0.9933,-0.0499,0.0729
+Martin 3x3,Full,14003,exact,0.9933,-0.0499,0.0688
+Martin 3x3,Full,14004,estimated,0.9919,-0.0499,0.0686
+Martin 3x3,Full,14004,exact,0.9919,-0.0499,0.0673
+Martin 3x3,Full,14005,estimated,0.9919,-0.0499,0.075
+Martin 3x3,Full,14005,exact,0.9919,-0.0499,0.0724
+ECB 2x2,Ideal,14001,estimated,0.9998,-0.0311,0.0047
+ECB 2x2,Ideal,14001,exact,0.9998,-0.0311,0.0058
+ECB 2x2,Ideal,14002,estimated,0.9995,-0.0311,0.0061
+ECB 2x2,Ideal,14002,exact,0.9995,-0.0311,0.0042
+ECB 2x2,Ideal,14003,estimated,0.9999,-0.0311,0.006
+ECB 2x2,Ideal,14003,exact,0.9999,-0.0311,0.0041
+ECB 2x2,Ideal,14004,estimated,0.9997,-0.0311,0.0053
+ECB 2x2,Ideal,14004,exact,0.9997,-0.0311,0.0091
+ECB 2x2,Ideal,14005,estimated,1.0,-0.0311,0.0029
+ECB 2x2,Ideal,14005,exact,1.0,-0.0311,0.0044
+ECB 2x2,Readout,14001,estimated,1.0,-0.0311,0.0203
+ECB 2x2,Readout,14001,exact,1.0,-0.0311,0.0159
+ECB 2x2,Readout,14002,estimated,0.9996,-0.0311,0.0167
+ECB 2x2,Readout,14002,exact,0.9996,-0.0311,0.0204
+ECB 2x2,Readout,14003,estimated,0.9999,-0.0311,0.0177
+ECB 2x2,Readout,14003,exact,0.9999,-0.0311,0.0172
+ECB 2x2,Readout,14004,estimated,0.9994,-0.0311,0.0201
+ECB 2x2,Readout,14004,exact,0.9994,-0.0311,0.0235
+ECB 2x2,Readout,14005,estimated,1.0,-0.0311,0.0182
+ECB 2x2,Readout,14005,exact,1.0,-0.0311,0.0152
+ECB 2x2,1q gates,14001,estimated,0.9998,-0.0311,0.009
+ECB 2x2,1q gates,14001,exact,0.9998,-0.0311,0.0066
+ECB 2x2,1q gates,14002,estimated,0.9996,-0.0311,0.0054
+ECB 2x2,1q gates,14002,exact,0.9996,-0.0311,0.0073
+ECB 2x2,1q gates,14003,estimated,0.9999,-0.0311,0.0087
+ECB 2x2,1q gates,14003,exact,0.9999,-0.0311,0.0078
+ECB 2x2,1q gates,14004,estimated,0.9996,-0.0311,0.0074
+ECB 2x2,1q gates,14004,exact,0.9996,-0.0311,0.0122
+ECB 2x2,1q gates,14005,estimated,1.0,-0.0311,0.0067
+ECB 2x2,1q gates,14005,exact,1.0,-0.0311,0.006
+ECB 2x2,2q gates,14001,estimated,0.9998,-0.0311,0.0277
+ECB 2x2,2q gates,14001,exact,0.9998,-0.0311,0.0225
+ECB 2x2,2q gates,14002,estimated,0.9995,-0.0311,0.0223
+ECB 2x2,2q gates,14002,exact,0.9995,-0.0311,0.0286
+ECB 2x2,2q gates,14003,estimated,1.0,-0.0311,0.0254
+ECB 2x2,2q gates,14003,exact,1.0,-0.0311,0.0263
+ECB 2x2,2q gates,14004,estimated,0.9995,-0.0311,0.0279
+ECB 2x2,2q gates,14004,exact,0.9995,-0.0311,0.0301
+ECB 2x2,2q gates,14005,estimated,1.0,-0.0311,0.0285
+ECB 2x2,2q gates,14005,exact,1.0,-0.0311,0.0247
+ECB 2x2,Decoherence,14001,estimated,0.9999,-0.0311,0.0206
+ECB 2x2,Decoherence,14001,exact,0.9999,-0.0311,0.0185
+ECB 2x2,Decoherence,14002,estimated,0.9995,-0.0311,0.0154
+ECB 2x2,Decoherence,14002,exact,0.9995,-0.0311,0.0207
+ECB 2x2,Decoherence,14003,estimated,0.9999,-0.0311,0.0201
+ECB 2x2,Decoherence,14003,exact,0.9999,-0.0311,0.0176
+ECB 2x2,Decoherence,14004,estimated,0.9996,-0.0311,0.0197
+ECB 2x2,Decoherence,14004,exact,0.9996,-0.0311,0.0246
+ECB 2x2,Decoherence,14005,estimated,1.0,-0.0311,0.0214
+ECB 2x2,Decoherence,14005,exact,1.0,-0.0311,0.0178
+ECB 2x2,Full,14001,estimated,1.0,-0.0311,0.0508
+ECB 2x2,Full,14001,exact,1.0,-0.0311,0.0441
+ECB 2x2,Full,14002,estimated,0.9995,-0.0311,0.0445
+ECB 2x2,Full,14002,exact,0.9995,-0.0311,0.0524
+ECB 2x2,Full,14003,estimated,1.0,-0.0311,0.0465
+ECB 2x2,Full,14003,exact,1.0,-0.0311,0.0457
+ECB 2x2,Full,14004,estimated,0.9992,-0.0311,0.0501
+ECB 2x2,Full,14004,exact,0.9992,-0.0311,0.0536
+ECB 2x2,Full,14005,estimated,0.9999,-0.0311,0.0515
+ECB 2x2,Full,14005,exact,0.9999,-0.0311,0.0461
+ECB 3x3,Ideal,14001,estimated,0.9998,0.015,0.0053
+ECB 3x3,Ideal,14001,exact,0.9998,0.015,0.0019
+ECB 3x3,Ideal,14002,estimated,0.9996,0.015,0.003
+ECB 3x3,Ideal,14002,exact,0.9996,0.015,0.002
+ECB 3x3,Ideal,14003,estimated,0.9999,0.015,0.0039
+ECB 3x3,Ideal,14003,exact,0.9999,0.015,0.003
+ECB 3x3,Ideal,14004,estimated,0.9998,0.015,0.0049
+ECB 3x3,Ideal,14004,exact,0.9998,0.015,0.0036
+ECB 3x3,Ideal,14005,estimated,0.9999,0.015,0.0033
+ECB 3x3,Ideal,14005,exact,0.9999,0.015,0.0038
+ECB 3x3,Readout,14001,estimated,0.9935,0.015,0.0203
+ECB 3x3,Readout,14001,exact,0.9935,0.015,0.0143
+ECB 3x3,Readout,14002,estimated,0.9948,0.015,0.0191
+ECB 3x3,Readout,14002,exact,0.9948,0.015,0.0174
+ECB 3x3,Readout,14003,estimated,0.9965,0.015,0.0197
+ECB 3x3,Readout,14003,exact,0.9965,0.015,0.0131
+ECB 3x3,Readout,14004,estimated,0.9956,0.015,0.014
+ECB 3x3,Readout,14004,exact,0.9956,0.015,0.0161
+ECB 3x3,Readout,14005,estimated,0.996,0.015,0.0213
+ECB 3x3,Readout,14005,exact,0.996,0.015,0.0197
+ECB 3x3,1q gates,14001,estimated,0.999,0.015,0.0174
+ECB 3x3,1q gates,14001,exact,0.999,0.015,0.0155
+ECB 3x3,1q gates,14002,estimated,0.9983,0.015,0.0148
+ECB 3x3,1q gates,14002,exact,0.9983,0.015,0.0141
+ECB 3x3,1q gates,14003,estimated,0.9992,0.015,0.0166
+ECB 3x3,1q gates,14003,exact,0.9992,0.015,0.0138
+ECB 3x3,1q gates,14004,estimated,0.9986,0.015,0.0115
+ECB 3x3,1q gates,14004,exact,0.9986,0.015,0.0137
+ECB 3x3,1q gates,14005,estimated,0.9973,0.015,0.0135
+ECB 3x3,1q gates,14005,exact,0.9973,0.015,0.0184
+ECB 3x3,2q gates,14001,estimated,0.9914,0.015,0.0742
+ECB 3x3,2q gates,14001,exact,0.9914,0.015,0.0727
+ECB 3x3,2q gates,14002,estimated,0.9925,0.015,0.0769
+ECB 3x3,2q gates,14002,exact,0.9925,0.015,0.0779
+ECB 3x3,2q gates,14003,estimated,0.994,0.015,0.0733
+ECB 3x3,2q gates,14003,exact,0.994,0.015,0.0728
+ECB 3x3,2q gates,14004,estimated,0.9923,0.015,0.0698
+ECB 3x3,2q gates,14004,exact,0.9923,0.015,0.0678
+ECB 3x3,2q gates,14005,estimated,0.9904,0.015,0.0748
+ECB 3x3,2q gates,14005,exact,0.9904,0.015,0.0771
+ECB 3x3,Decoherence,14001,estimated,0.9967,0.015,0.0329
+ECB 3x3,Decoherence,14001,exact,0.9967,0.015,0.0298
+ECB 3x3,Decoherence,14002,estimated,0.997,0.015,0.0352
+ECB 3x3,Decoherence,14002,exact,0.997,0.015,0.0297
+ECB 3x3,Decoherence,14003,estimated,0.9976,0.015,0.0314
+ECB 3x3,Decoherence,14003,exact,0.9976,0.015,0.0352
+ECB 3x3,Decoherence,14004,estimated,0.9976,0.015,0.0314
+ECB 3x3,Decoherence,14004,exact,0.9976,0.015,0.0323
+ECB 3x3,Decoherence,14005,estimated,0.9963,0.015,0.032
+ECB 3x3,Decoherence,14005,exact,0.9963,0.015,0.0343
+ECB 3x3,Full,14001,estimated,0.9834,0.015,0.0983
+ECB 3x3,Full,14001,exact,0.9834,0.015,0.0929
+ECB 3x3,Full,14002,estimated,0.9848,0.015,0.1008
+ECB 3x3,Full,14002,exact,0.9848,0.015,0.1009
+ECB 3x3,Full,14003,estimated,0.9891,0.015,0.0956
+ECB 3x3,Full,14003,exact,0.9891,0.015,0.0989
+ECB 3x3,Full,14004,estimated,0.9863,0.015,0.0959
+ECB 3x3,Full,14004,exact,0.9863,0.015,0.0944
+ECB 3x3,Full,14005,estimated,0.9854,0.015,0.0979
+ECB 3x3,Full,14005,exact,0.9854,0.015,0.0994

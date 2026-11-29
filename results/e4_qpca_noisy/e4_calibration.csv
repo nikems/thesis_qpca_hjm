@@ -1,0 +1,8 @@
+,Median
+Readout error,0.007568359375
+1-qubit gate error (sx),0.00022868757107977525
+2-qubit gate error (cz),0.0039033828523107883
+T1 (us),144.85526609546147
+T2 (us),87.95068681159162
+sx duration (ns),24.0
+cz duration (ns),84.0

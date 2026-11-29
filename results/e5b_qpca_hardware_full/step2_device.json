@@ -1,0 +1,71 @@
+{
+ "backend": "ibm_fez",
+ "date_utc": "2026-11-28T00:22:07.049958+00:00",
+ "optimization_level": 3,
+ "seed_transpiler": 0,
+ "shots": 8192,
+ "circuits": {
+  "Martin 2x2": {
+   "initial_layout": [
+    23,
+    24,
+    22
+   ],
+   "depth": 33,
+   "two_qubit_gates": 9,
+   "gates": {
+    "sx": 21,
+    "rz": 21,
+    "cz": 9,
+    "x": 3
+   }
+  },
+  "Martin 3x3": {
+   "initial_layout": [
+    23,
+    24,
+    22,
+    21
+   ],
+   "depth": 92,
+   "two_qubit_gates": 22,
+   "gates": {
+    "sx": 66,
+    "rz": 63,
+    "cz": 22,
+    "x": 2
+   }
+  },
+  "ECB 2x2": {
+   "initial_layout": [
+    23,
+    24,
+    22
+   ],
+   "depth": 30,
+   "two_qubit_gates": 9,
+   "gates": {
+    "sx": 21,
+    "rz": 20,
+    "cz": 9,
+    "x": 2
+   }
+  },
+  "ECB 3x3": {
+   "initial_layout": [
+    23,
+    24,
+    22,
+    21
+   ],
+   "depth": 90,
+   "two_qubit_gates": 22,
+   "gates": {
+    "sx": 66,
+    "rz": 61,
+    "cz": 22
+   }
+  }
+ },
+ "calibration": "2026-11-28 00:49:50+01:00"
+}
